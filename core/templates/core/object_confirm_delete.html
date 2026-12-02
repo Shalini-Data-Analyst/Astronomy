@@ -1,0 +1,1 @@
+{% extends 'core/base.html' %}{% block content %}<section class="form-section"><div class="styled-form"><h1>Remove {{ item.name }}?</h1><p>This action permanently deletes this catalog record.</p><form method="post">{% csrf_token %}<button class="button" type="submit">Confirm delete</button></form><a href="{% url 'object_detail' item.pk %}">Cancel</a></div></section>{% endblock %}
